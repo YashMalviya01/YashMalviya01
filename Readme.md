@@ -130,8 +130,6 @@ I design data solutions around separation of concerns, reproducibility, reliable
 
 <img width="70%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=YashMalviya01&hide_border=true&background=171A1D&ring=D9B77D&fire=D9B77D&currStreakLabel=D9B77D&sideLabels=C4C9CD&currStreakNum=F1EFE7&sideNums=F1EFE7&dates=C4C9CD" />
 
-<img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=YashMalviya01&bg_color=171A1D&color=D9B77D&line=B9A17B&point=F1EFE7&area=true&area_color=B9A17B&hide_border=true" />
-
 </div>
 
 ## 07 — Contribution Snake
