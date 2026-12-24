@@ -50,7 +50,7 @@ I design data solutions around separation of concerns, reproducibility, reliable
 | :--- | :--- | :--- | :--- |
 | **[AERIQ — Aviation Intelligence](https://github.com/YashMalviya01/AERIQ-AWS-Data-Engineering)** · [Live Demo](https://frontend-tv5r.vercel.app) | Built an end-to-end serverless aviation data platform with API ingestion, medallion transformations, dimensional modelling, secure publication and an interactive dashboard. | Python, AWS Lambda, S3, SQS, Athena, Glue Catalog, DynamoDB, Step Functions, Cognito, React, GitHub Actions | 3 integrated data providers, 20 monitored regions, 15 Gold tables/views, 8 dashboard modules and 733 previously passing automated tests. |
 | **Walmart Data Engineering** | Developed retail data ingestion and transformation workflows using a layered lakehouse architecture, dbt models and data quality checks. | PostgreSQL, Databricks, dbt, SQL, Python | Implemented retail data models and validation workflows; project scope includes business-ready analytical datasets. |
-| **Crypto Data Engineering** | Designed an end-to-end cryptocurrency data pipeline focused on ingestion, transformation and analytical consumption. | Python, SQL, ETL / ELT | Portfolio pipeline project focused on reproducible data processing and analytical datasets. |
+| **[Crypto Data Engineering](https://github.com/YashMalviya01/CryptIQ-Data-Engineering-End-to-End-Project)** | Designed an end-to-end cryptocurrency data pipeline focused on ingestion, transformation and analytical consumption. | Python, SQL, ETL / ELT | Portfolio pipeline project focused on reproducible data processing and analytical datasets. |
 
 ### Business Intelligence & Analytics
 
